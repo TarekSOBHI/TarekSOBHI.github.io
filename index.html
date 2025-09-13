@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarek Sobhy - Personal Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom scrollbar for a more modern look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1f2937; /* dark gray */
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #3b82f6; /* blue */
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #2563eb; /* darker blue */
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+
+    <!-- Header & Navigation -->
+    <header id="header" class="bg-gray-900/80 backdrop-blur-sm fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#home" class="text-2xl font-bold text-white hover:text-blue-500 transition-colors">TS.</a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#about" class="text-gray-300 hover:text-blue-500 transition-colors">About</a>
+                <a href="#projects" class="text-gray-300 hover:text-blue-500 transition-colors">Projects</a>
+                <a href="#skills" class="text-gray-300 hover:text-blue-500 transition-colors">Skills</a>
+                <a href="#contact" class="text-gray-300 hover:text-blue-500 transition-colors">Contact</a>
+            </nav>
+            <button id="mobile-menu-button" class="md:hidden text-gray-300 focus:outline-none">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="#about" class="block py-2 text-gray-300 hover:text-blue-500 transition-colors">About</a>
+            <a href="#projects" class="block py-2 text-gray-300 hover:text-blue-500 transition-colors">Projects</a>
+            <a href="#skills" class="block py-2 text-gray-300 hover:text-blue-500 transition-colors">Skills</a>
+            <a href="#contact" class="block py-2 text-gray-300 hover:text-blue-500 transition-colors">Contact</a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 pt-24">
+
+        <!-- Home/Hero Section -->
+        <section id="home" class="min-h-screen flex items-center">
+            <div class="text-center md:text-left w-full">
+                <p class="text-lg text-blue-400 font-medium">Hello, I'm</p>
+                <h1 class="text-5xl md:text-7xl font-bold mt-2 text-white">Tarek Sobhy</h1>
+                <h2 class="text-3xl md:text-5xl font-semibold mt-4 text-gray-400">Computer Science Graduate & Data Analyst.</h2>
+                <p class="mt-6 max-w-2xl mx-auto md:mx-0 text-gray-300">
+                    A motivated Computer Science graduate with a passion for both software engineering and data analysis. Proficient in Python, Java, and C++, with hands-on experience turning complex data into actionable insights using SQL, Power BI, and Tableau. Seeking to leverage a blend of technical skills to contribute to innovative projects.
+                </p>
+                <div class="mt-8 flex justify-center md:justify-start space-x-4">
+                    <a href="#projects" class="bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-lg transition-transform transform hover:scale-105 shadow-lg shadow-blue-600/30">
+                        View My Work
+                    </a>
+                    <a href="#contact" class="bg-gray-700 hover:bg-gray-600 text-white font-semibold py-3 px-6 rounded-lg transition-transform transform hover:scale-105 shadow-lg shadow-gray-700/30">
+                        Get In Touch
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20">
+            <h2 class="text-4xl font-bold text-center mb-12 text-white">About Me</h2>
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="w-full md:w-1/3 flex justify-center">
+                    <img src="https://placehold.co/400x400/1f2937/FFFFFF?text=TS" alt="Tarek Sobhy" class="rounded-full w-64 h-64 md:w-80 md:h-80 object-cover border-4 border-blue-500 shadow-xl">
+                </div>
+                <div class="w-full md:w-2/3">
+                    <p class="text-lg text-gray-300 mb-4">
+                        As a recent Computer Science graduate from Cairo University, I've built a strong foundation in software engineering principles, mastering object-oriented programming, algorithms, and data structures. I'm proficient in languages like Python, Java, and C++, and I'm passionate about applying these skills to solve complex problems and build efficient, high-quality software.
+                    </p>
+                    <p class="text-lg text-gray-300">
+                        My passion extends into the world of data. Through internships at Orange Digital Center and ALX Africa, I've gained valuable hands-on experience in data science and analysis. I enjoy transforming raw data into meaningful stories and actionable insights using tools like SQL, Power BI, and Tableau. I'm now eager to find a role where I can combine my software engineering and data analysis skills to contribute to innovative, data-driven solutions.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-20">
+            <h2 class="text-4xl font-bold text-center mb-12 text-white">My Projects</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <!-- Project Card 1 -->
+                <div class="bg-gray-800 rounded-lg overflow-hidden shadow-lg hover:shadow-blue-500/30 transition-shadow duration-300 transform hover:-translate-y-2">
+                    <img src="https://placehold.co/600x400/111827/FFFFFF?text=Data+Science" alt="Data Science Project" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2 text-white">Data Science & ML</h3>
+                        <p class="text-gray-400 mb-4">Hands-on data science projects focusing on data analysis and machine learning techniques, completed during my internship at Orange Digital Center.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-yellow-900/50 text-yellow-300 text-sm font-medium px-2.5 py-1 rounded-full">Python</span>
+                            <span class="bg-purple-900/50 text-purple-300 text-sm font-medium px-2.5 py-1 rounded-full">Machine Learning</span>
+                            <span class="bg-blue-900/50 text-blue-300 text-sm font-medium px-2.5 py-1 rounded-full">Data Analysis</span>
+                        </div>
+                        <div class="flex space-x-4 mt-4">
+                            <a href="#" class="text-gray-400 hover:text-gray-300 font-semibold flex items-center gap-2"><i data-lucide="github" class="w-5 h-5"></i> Source Code</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project Card 2 -->
+                <div class="bg-gray-800 rounded-lg overflow-hidden shadow-lg hover:shadow-blue-500/30 transition-shadow duration-300 transform hover:-translate-y-2">
+                    <img src="https://placehold.co/600x400/111827/FFFFFF?text=Data+Analysis" alt="Data Analysis Project" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2 text-white">Data Analysis Dashboards</h3>
+                        <p class="text-gray-400 mb-4">Developed data analysis skills through practical projects at ALX Africa, utilizing tools like Power BI and Tableau to create insightful visualizations.</p>
+                         <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-blue-900/50 text-blue-300 text-sm font-medium px-2.5 py-1 rounded-full">Power BI</span>
+                            <span class="bg-green-900/50 text-green-300 text-sm font-medium px-2.5 py-1 rounded-full">Tableau</span>
+                            <span class="bg-yellow-900/50 text-yellow-300 text-sm font-medium px-2.5 py-1 rounded-full">DAX</span>
+                        </div>
+                        <div class="flex space-x-4 mt-4">
+                            <a href="#" class="text-gray-400 hover:text-gray-300 font-semibold flex items-center gap-2"><i data-lucide="github" class="w-5 h-5"></i> Source Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-20">
+            <h2 class="text-4xl font-bold text-center mb-12 text-white">My Skillset</h2>
+            <div class="max-w-4xl mx-auto">
+                <div class="flex flex-wrap justify-center gap-6">
+                    <div class="bg-gray-800 p-4 rounded-lg flex items-center gap-3 shadow-md hover:bg-gray-700 transition-colors">
+                        <i data-lucide="code-2" class="w-8 h-8 text-blue-400"></i>
+                        <span class="font-semibold text-lg">C++</span>
+                    </div>
+                     <div class="bg-gray-800 p-4 rounded-lg flex items-center gap-3 shadow-md hover:bg-gray-700 transition-colors">
+                        <i data-lucide="code-2" class="w-8 h-8 text-orange-400"></i>
+                        <span class="font-semibold text-lg">Java</span>
+                    </div>
+                     <div class="bg-gray-800 p-4 rounded-lg flex items-center gap-3 shadow-md hover:bg-gray-700 transition-colors">
+                        <i data-lucide="code-2" class="w-8 h-8 text-yellow-400"></i>
+                        <span class="font-semibold text-lg">Python</span>
+                    </div>
+                     <div class="bg-gray-800 p-4 rounded-lg flex items-center gap-3 shadow-md hover:bg-gray-700 transition-colors">
+                        <i data-lucide="database" class="w-8 h-8 text-green-400"></i>
+                        <span class="font-semibold text-lg">SQL</span>
+                    </div>
+                     <div class="bg-gray-800 p-4 rounded-lg flex items-center gap-3 shadow-md hover:bg-gray-700 transition-colors">
+                        <i data-lucide="brain-circuit" class="w-8 h-8 text-pink-400"></i>
+                        <span class="font-semibold text-lg">Machine Learning</span>
+                    </div>
+                     <div class="bg-gray-800 p-4 rounded-lg flex items-center gap-3 shadow-md hover:bg-gray-700 transition-colors">
+                        <i data-lucide="git-branch" class="w-8 h-8 text-red-400"></i>
+                        <span class="font-semibold text-lg">Git</span>
+                    </div>
+                    <div class="bg-gray-800 p-4 rounded-lg flex items-center gap-3 shadow-md hover:bg-gray-700 transition-colors">
+                        <i data-lucide="bar-chart-3" class="w-8 h-8 text-teal-400"></i>
+                        <span class="font-semibold text-lg">Power BI & Tableau</span>
+                    </div>
+                    <div class="bg-gray-800 p-4 rounded-lg flex items-center gap-3 shadow-md hover:bg-gray-700 transition-colors">
+                        <i data-lucide="file-spreadsheet" class="w-8 h-8 text-green-500"></i>
+                        <span class="font-semibold text-lg">Excel</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20">
+            <h2 class="text-4xl font-bold text-center mb-4 text-white">Get In Touch</h2>
+            <p class="text-center text-gray-400 max-w-xl mx-auto mb-12">
+                I'm currently open to new opportunities. Whether you have a question or want to discuss a project, my inbox is always open. I'll get back to you as soon as possible!
+            </p>
+            <div class="text-center">
+                 <a href="mailto:tareksobhy174@gmail.com" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-semibold text-lg py-4 px-8 rounded-lg transition-transform transform hover:scale-105 shadow-lg shadow-blue-600/30">
+                    Say Hello
+                </a>
+            </div>
+            <div class="mt-12 flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-8 text-gray-300">
+                <div class="flex items-center gap-3">
+                    <i data-lucide="phone" class="w-6 h-6 text-blue-400"></i>
+                    <a href="tel:+201029794199" class="hover:text-blue-400 transition-colors">+20 102 979 4199</a>
+                </div>
+                <div class="flex items-center gap-3">
+                    <i data-lucide="map-pin" class="w-6 h-6 text-blue-400"></i>
+                    <span>Giza, Egypt</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800/50 mt-20">
+        <div class="container mx-auto px-6 py-8">
+             <div class="flex justify-center space-x-6 mb-6">
+                <a href="#" class="text-gray-400 hover:text-white transition-colors"><i data-lucide="github" class="w-7 h-7"></i></a>
+                <a href="#" class="text-gray-400 hover:text-white transition-colors"><i data-lucide="linkedin" class="w-7 h-7"></i></a>
+            </div>
+            <p class="text-center text-gray-500">&copy; 2025 Tarek Sobhy. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const icon = mobileMenuButton.querySelector('i');
+            if (mobileMenu.classList.contains('hidden')) {
+                icon.setAttribute('data-lucide', 'menu');
+            } else {
+                icon.setAttribute('data-lucide', 'x');
+            }
+            lucide.createIcons(); // Re-render icons
+        });
+
+        // Close mobile menu on link click
+        document.querySelectorAll('#mobile-menu a, .container a[href^="#"]').forEach(link => {
+            link.addEventListener('click', (e) => {
+                 if(link.parentElement.id === 'mobile-menu' || link.hash) {
+                    mobileMenu.classList.add('hidden');
+                    mobileMenuButton.querySelector('i').setAttribute('data-lucide', 'menu');
+                    lucide.createIcons();
+                 }
+            });
+        });
+
+        // Header shadow on scroll
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('shadow-lg');
+            } else {
+                header.classList.remove('shadow-lg');
+            }
+        });
+
+        // Add fade-in animation to sections on scroll
+        const sections = document.querySelectorAll('section');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in-visible');
+                    entry.target.classList.remove('fade-in-hidden');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        sections.forEach(section => {
+            section.classList.add('fade-in-hidden');
+            observer.observe(section);
+        });
+    </script>
+    <style>
+        .fade-in-hidden {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-in-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</body>
+</html>
+
+
+
+
+
+
